@@ -199,24 +199,6 @@
   .c-amber { --c: #d97706; --cbg: #fff6e0; }
 
   /* ============ SCAN ============ */
-  .scan-wrap { display: flex; justify-content: center; margin-bottom: 8px; }
-  .scan-area {
-    width: 220px; height: 220px; border-radius: 28px; position: relative; overflow: hidden;
-    background: var(--surface); box-shadow: var(--shadow-lg); border: 1px solid var(--border);
-    display: grid; place-items: center;
-  }
-  .scan-area .qr { width: 120px; height: 120px; color: var(--ink); opacity: .14; }
-  .scan-line { position: absolute; left: 16px; right: 16px; height: 3px; border-radius: 3px; background: linear-gradient(90deg, transparent, var(--accent), transparent); animation: scanLine 2.4s ease-in-out infinite; box-shadow: 0 0 16px var(--accent); }
-  @keyframes scanLine { 0%,100% { top: 14%; } 50% { top: 84%; } }
-  .corner { position: absolute; width: 34px; height: 34px; border: 4px solid var(--accent); }
-  .corner.tl { top: 14px; left: 14px; border-right: 0; border-bottom: 0; border-top-left-radius: 14px; }
-  .corner.tr { top: 14px; right: 14px; border-left: 0; border-bottom: 0; border-top-right-radius: 14px; }
-  .corner.bl { bottom: 14px; left: 14px; border-right: 0; border-top: 0; border-bottom-left-radius: 14px; }
-  .corner.br { bottom: 14px; right: 14px; border-left: 0; border-top: 0; border-bottom-right-radius: 14px; }
-  .scan-hint { text-align: center; font-size: 12px; color: var(--muted); margin-bottom: 22px; }
-  .or-divider { color: var(--muted); font-family: var(--mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; display: flex; align-items: center; gap: 12px; width: 100%; margin-bottom: 18px; }
-  .or-divider::before, .or-divider::after { content: ''; flex: 1; height: 1px; background: var(--border2); }
-
   .choice-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
   .choice-grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
   .choice {
@@ -377,7 +359,6 @@
   <symbol id="i-code" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></symbol>
   <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="14" y2="17"/></symbol>
   <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2z"/></symbol>
-  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></symbol>
   <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></symbol>
   <symbol id="i-left" viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></symbol>
@@ -388,7 +369,6 @@
   <symbol id="i-chart" viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></symbol>
   <symbol id="i-layers" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></symbol>
   <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></symbol>
-  <symbol id="i-qr" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3M14 20h3M20 20h1"/></symbol>
 </svg>
 
 <div class="toast" id="toast"></div>
@@ -410,9 +390,9 @@
       <div>
         <div class="eyebrow"><span class="pulse"></span>ExpoIngenierías · Diciembre 2026</div>
         <h1 class="hero-title">Evaluación de <span class="grad">proyectos</span> de ingeniería</h1>
-        <p class="hero-desc">Escanea el QR del equipo, aplica la rúbrica desde tu celular y consulta los mejores proyectos por categoría y etapa.</p>
+        <p class="hero-desc">Escribe el ID del equipo, aplica la rúbrica desde tu celular y consulta los mejores proyectos por categoría y etapa.</p>
         <div class="btn-group">
-          <button class="btn btn-primary btn-lg" onclick="resetScan();goTo('screen-scan')"><svg class="i"><use href="#i-camera"/></svg>Evaluar equipo</button>
+          <button class="btn btn-primary btn-lg" onclick="resetScan();goTo('screen-scan')"><svg class="i"><use href="#i-check"/></svg>Evaluar equipo</button>
           <button class="btn btn-secondary btn-lg" onclick="goTo('screen-admin-login')"><svg class="i"><use href="#i-lock"/></svg>Panel admin</button>
         </div>
       </div>
@@ -494,20 +474,11 @@
   <div class="content">
     <div class="stepper" data-step="1"></div>
     <h2 class="page-title">Identificar equipo</h2>
-    <p class="page-sub">Escanea el código QR del equipo o ingresa su ID manualmente.</p>
+    <p class="page-sub">Escribe el ID del equipo y los datos del proyecto se cargarán solos.</p>
 
-    <div class="scan-wrap">
-      <div class="scan-area">
-        <svg class="i qr" style="stroke-width:1.2"><use href="#i-qr"/></svg>
-        <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
-        <div class="scan-line"></div>
-      </div>
-    </div>
-    <p class="scan-hint">Cámara QR (demo — ingresa el ID manualmente)</p>
-
-    <div class="or-divider">ID del equipo</div>
     <div class="form-group">
-      <input type="text" class="form-input mono" id="team-id-input" placeholder="Ej. PF12, PS3, P40" autocomplete="off" autocapitalize="characters" oninput="lookupTeam()" />
+      <label class="form-label">ID del equipo</label>
+      <input type="text" class="form-input mono" id="team-id-input" placeholder="Ej. PF12, PS3, P40" autocomplete="off" autofocus autocapitalize="characters" oninput="lookupTeam()" />
       <div id="team-found" style="display:none;margin-top:10px;padding:12px 14px;border-radius:12px;font-size:13px;line-height:1.45;"></div>
     </div>
 
@@ -640,6 +611,7 @@
     <div id="tab-all">
       <div class="list-card" id="all-teams-list"></div>
       <div class="admin-actions">
+        <button class="btn btn-secondary btn-sm" onclick="refreshAdmin()">Actualizar</button>
         <button class="btn btn-secondary btn-sm" onclick="exportCSV()"><svg class="i"><use href="#i-download"/></svg>Exportar CSV</button>
         <button class="btn btn-danger btn-sm" onclick="clearData()"><svg class="i"><use href="#i-trash"/></svg>Limpiar datos</button>
       </div>
@@ -654,6 +626,12 @@
 // ============================================================
 const ADMIN_PASS = "expo2026";
 const STORAGE_KEY = "expoingenieria_evals_dic2026";
+
+// ---- Conexión a Supabase (déjalas vacías para trabajar solo en este dispositivo) ----
+const SUPABASE_URL = "";   // Ej. "https://abcdxyz.supabase.co"
+const SUPABASE_KEY = "";   // Clave "anon" / "publishable" (Project Settings > API)
+const REMOTE = !!(SUPABASE_URL && SUPABASE_KEY);
+const PENDING_KEY = STORAGE_KEY + "_pendientes";
 const TEAMS = {"P1":{"n":"AKF Con Cadenas de Semimarkov","c":"investigacion","e":"especializacion","m":"TC3073"},"P2":{"n":"Proyecto BECCAR","c":"investigacion","e":"enfoque","m":"IN2004B"},"P3":{"n":"Proyecto TEMISA","c":"investigacion","e":"enfoque","m":"IN2004B"},"P4":{"n":"Incremento de la eficiencia operativa de la línea de t-shirt","c":"investigacion","e":"especializacion","m":"IN3074"},"PS1":{"n":"VEYLUMI","c":"prototipo-software","e":"exploracion","m":"TC1038"},"PS2":{"n":"Sistema de Trazabilidad Digital","c":"prototipo-software","e":"especializacion","m":"IN3074"},"PS3":{"n":"Reducción de paros de línea por falta de habilitaciones en Industrias VALORE","c":"prototipo-software","e":"especializacion","m":"IN3074.601"},"P5":{"n":"Mejora de Flujo de Muestras de Nuevos Desarrollos","c":"investigacion","e":"especializacion","m":"IN3074"},"P6":{"n":"Identificación y corrección de Zonas de Transporte","c":"investigacion","e":"especializacion","m":"IN3074"},"PS4":{"n":"Reducción de paros de línea por falta de habilitaciones en Industrias VALORE","c":"prototipo-software","e":"especializacion","m":"IN3074.601"},"P7":{"n":"Simulación de la cadena de suministro de semiconductores: impacto de la capacidad ATP en México","c":"investigacion","e":"especializacion","m":"IN3071"},"PS5":{"n":"NeuroAuth: Autenticación biométrica mediante actividad cerebral (EEG)","c":"prototipo-software","e":"enfoque","m":"TC2007B"},"PF1":{"n":"Banco de pruebas para estandarización de motores de cohetes","c":"prototipo-fisico","e":"exploracion","m":"F1025B"},"PF2":{"n":"MimicTwin","c":"prototipo-fisico","e":"enfoque","m":"TE2004B"},"P8":{"n":"Producción y gestión de proyectos de desarrollo de videojuegos","c":"investigacion","e":"especializacion","m":"IN3074"},"P9":{"n":"OPTIMIZACION DE COSTOS LOGISTICOS Y DISEÑO DE RUTA","c":"investigacion","e":"especializacion","m":"IN3074"},"PS6":{"n":"Sistema de Trazabilidad Digital","c":"prototipo-software","e":"especializacion","m":"IN3074"},"P10":{"n":"Análisis Bioinformático del Lago Atotonilco","c":"investigacion","e":"especializacion","m":"CRN 26543"},"P11":{"n":"Análisis Bioinformático de Lago Chapala","c":"investigacion","e":"especializacion","m":"CRN 26543"},"PF3":{"n":"Monitoreo Inteligente Industrial 4.0","c":"prototipo-fisico","e":"especializacion","m":"M3010C"},"PF4":{"n":"Monitoreo Inteligente Industrial 4.0","c":"prototipo-fisico","e":"especializacion","m":"M3010C"},"PF5":{"n":"Monitoreo Inteligente Industrial 4.0","c":"prototipo-fisico","e":"especializacion","m":"M3010C"},"PF6":{"n":"Monitoreo Inteligente Industrial 4.0","c":"prototipo-fisico","e":"especializacion","m":"M3010C"},"P12":{"n":"Estandarización y optimización del modelo operativo de CFO as a Service en RGA","c":"investigacion","e":"especializacion","m":"IN3074"},"P13":{"n":"Sistema multiagente para el análisis de datos electroencefalográficos","c":"investigacion","e":"especializacion","m":"TC3073"},"PF7":{"n":"CyberSmart: Sistemas Ciberfísicos Inteligentes","c":"prototipo-fisico","e":"especializacion","m":"MR3005C"},"PF8":{"n":"CyberSmart: Sistemas Ciberfísicos Inteligentes","c":"prototipo-fisico","e":"especializacion","m":"MR3005C"},"PF9":{"n":"CyberSmart: Sistemas Ciberfísicos Inteligentes","c":"prototipo-fisico","e":"especializacion","m":"MR3005C"},"P14":{"n":"Reducción de Material No Conforme (NCM) en Displays por Fallas Funcionales","c":"investigacion","e":"especializacion","m":"IN3074"},"P15":{"n":"Seguridad y eficacia de semaglutida sobre la función linfática en linfedema","c":"investigacion","e":"especializacion","m":"BT3007C"},"P16":{"n":"Seguridad y eficacia de tirzepatida y dienogest para el dolor en endometriosis","c":"investigacion","e":"especializacion","m":"BT3007C"},"P17":{"n":"Seguridad y eficacia de semaglutida como coadyuvante antifibrótico para esclerosis sistémica cutánea difusa","c":"investigacion","e":"especializacion","m":"BT3007C"},"PS7":{"n":"COMS (Carrier Opportunity Matching System)","c":"prototipo-software","e":"especializacion","m":"IN3074"},"P18":{"n":"Seguridad y eficacia de semaglutida y metformina en Síndrome Ovárico Metabólico Poliendócrino","c":"investigacion","e":"especializacion","m":"BT3007C"},"P19":{"n":"Using AI Agents to Make Better Supply Chain Decision","c":"investigacion","e":"especializacion","m":"A00838406"},"P20":{"n":"Análisis y mejora de entrega de suministros intrahospitalarios","c":"investigacion","e":"especializacion","m":"IN3071"},"PF10":{"n":"Tunel de viento interactivo","c":"prototipo-fisico","e":"enfoque","m":"m2005B"},"PF11":{"n":"Tunel de viento interactivo","c":"prototipo-fisico","e":"enfoque","m":"M2005B"},"PF12":{"n":"Interactive wind tunnel","c":"prototipo-fisico","e":"enfoque","m":"M2005B"},"PF13":{"n":"Interactive wind tunnel","c":"prototipo-fisico","e":"enfoque","m":"M2005B"},"P21":{"n":"Desarrollo de un sistema de monitoreo y predicción del agotamiento de resinas de intercambio iónico mediante aprendizaje automático","c":"investigacion","e":"enfoque","m":"IQ2010B"},"P22":{"n":"Automatización del Repositorio de Bluebooks","c":"investigacion","e":"especializacion","m":"IN3074"},"PF14":{"n":"IGNIS-1","c":"prototipo-fisico","e":"enfoque","m":"F1025B"},"P23":{"n":"Convergencia representacional y terreno común en la resolución de problemas entre humanos e IA","c":"investigacion","e":"especializacion","m":"IN3071"},"P24":{"n":"Optimización del proceso de etiquetado y empaque mediante balanceo, estandarización y control de indicadores.","c":"investigacion","e":"especializacion","m":"IN3074"},"P25":{"n":"Vigas de concreto asimétricas","c":"investigacion","e":"especializacion","m":"IQ3049"},"P26":{"n":"Mas allá de la luz: exploración de cielo con radio telescopio casero","c":"investigacion","e":"exploracion","m":"F2004S"},"P27":{"n":"Eficiencia y estandarización de las áreas de etiquetado y empaquetado","c":"investigacion","e":"especializacion","m":"IN3074"},"P28":{"n":"Comportamiento dinámico de estructuras portuarias","c":"investigacion","e":"especializacion","m":"IQ3040"},"P29":{"n":"Anodal tDCS and Neuromuscular Efficiency in Handgrip Force Control Across Task Demands","c":"investigacion","e":"especializacion","m":"TC3073"},"PF15":{"n":"HipSense","c":"prototipo-fisico","e":"enfoque","m":"BI2005B"},"PF16":{"n":"El Chamorrómetro","c":"prototipo-fisico","e":"enfoque","m":"BI2005B"},"PF17":{"n":"ThermoStep","c":"prototipo-fisico","e":"enfoque","m":"BI2005B"},"PF18":{"n":"Wearable monitoring","c":"prototipo-fisico","e":"enfoque","m":"BI2005B"},"P30":{"n":"Valorización de arcilla de Jalisco para el desarrollo de concretos de baja huella de carbono","c":"investigacion","e":"exploracion","m":"CV1004B"},"P31":{"n":"Hardware in the Loop Simulation for VTOL Drone Control Architecture","c":"investigacion","e":"especializacion","m":"TC3073."},"PF19":{"n":"Kap-kine (Reto KAPTER)","c":"prototipo-fisico","e":"enfoque","m":"BI2005B"},"PF20":{"n":"relieB","c":"prototipo-fisico","e":"especializacion","m":"BI3001B.501"},"PF21":{"n":"Hydrosense","c":"prototipo-fisico","e":"exploracion","m":"TC1004B"},"P32":{"n":"AraSilk: seda de araña biotecnológica como alternativa a las fibras de origen fósil","c":"investigacion","e":"especializacion","m":"BT3002B"},"PS8":{"n":"Guante Robot de Rehabilitación","c":"prototipo-software","e":"especializacion","m":"TC3073"},"PF22":{"n":"QbIT","c":"prototipo-fisico","e":"especializacion","m":"BI3001B"},"P33":{"n":"Mejora en ENNOVI","c":"investigacion","e":"enfoque","m":"IN2004B"},"P34":{"n":"Mejora de procesos en Ferrosa","c":"investigacion","e":"enfoque","m":"IN2004B"},"P35":{"n":"Análisis de la contaminación del aire en Guadalajara Jalisco","c":"investigacion","e":"exploracion","m":"NA"},"P36":{"n":"Dependencia operativa en la planeación logística de Ferrosa","c":"investigacion","e":"enfoque","m":"IN3074.604"},"P37":{"n":"Estudio de Tiempos y Optimización de Procesos del Almacén - Grupo AGC","c":"investigacion","e":"especializacion","m":"IN3074"},"P38":{"n":"Aprovechamiento de residuos de pino como fuente de biochar para concretos de baja huella de carbono","c":"investigacion","e":"especializacion","m":"IQ3051"},"P39":{"n":"Innovación en materiales cementantes mediante el aprovechamiento de biochar derivado de residuos de raicilla","c":"investigacion","e":"exploracion","m":"CV1004"},"P40":{"n":"Administración logística y de transporte CEMEX","c":"investigacion","e":"especializacion","m":"IN3074.604"},"P41":{"n":"Software abierto para Electronic Design Automation","c":"investigacion","e":"especializacion","m":"EI-AD26-360"},"PF23":{"n":"BAAX","c":"prototipo-fisico","e":"especializacion","m":"BI3003C"},"PS9":{"n":"Wrisprint","c":"prototipo-software","e":"especializacion","m":"BI3003C"},"PF24":{"n":"Los Batmans","c":"prototipo-fisico","e":"enfoque","m":"BI2005B.501"},"P42":{"n":"Construcción e integración de una ruta heteróloga de degradación de aspirina en Saccharomyces cerevisiae","c":"investigacion","e":"especializacion","m":"BT3026"},"PF25":{"n":"DUCTO-BOT","c":"prototipo-fisico","e":"exploracion","m":"TC1004B"},"PF26":{"n":"Módulo de votación digital Sufragio Plus","c":"prototipo-fisico","e":"exploracion","m":"TI1015"},"P43":{"n":"Evolución de fitoquelatinas sintasa por OrthoRep para quelación de metales pesados","c":"investigacion","e":"especializacion","m":"BT3026"},"PF27":{"n":"SweepSense","c":"prototipo-fisico","e":"exploracion","m":"TC1004B"},"PF28":{"n":"Design of a hood opening mechanism","c":"prototipo-fisico","e":"enfoque","m":"M2004B"},"PF29":{"n":"Design of a hood opening mechanism","c":"prototipo-fisico","e":"enfoque","m":"M2004B"},"P44":{"n":"Potencial protector del extracto de cáscara de pitaya en células HepG2 y A549","c":"investigacion","e":"especializacion","m":"BT3026"},"P45":{"n":"Análisis biomecanico de tenista prpfesional","c":"investigacion","e":"enfoque","m":"BI2004B"},"P46":{"n":"Pocket People","c":"investigacion","e":"especializacion","m":"IN3071"},"P47":{"n":"Propagación de disrupciones en los Aeropuertos de E. U.","c":"investigacion","e":"especializacion","m":"IN3071"},"PF30":{"n":"NeuroAdaptive VR Assessment for Cognitive Decline","c":"prototipo-fisico","e":"especializacion","m":"MR3038"},"P48":{"n":"Shadow Core Server","c":"investigacion","e":"especializacion","m":"M3046"},"P49":{"n":"Mejora de procesos","c":"investigacion","e":"especializacion","m":"M3046"}};
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -667,6 +645,43 @@ function loadData() {
   saveData(demo);
   return demo;
 }
+
+async function sb(path, opts = {}) {
+  const r = await fetch(SUPABASE_URL + '/rest/v1/' + path, { ...opts, headers: {
+    apikey: SUPABASE_KEY, Authorization: 'Bearer ' + SUPABASE_KEY, 'Content-Type': 'application/json', ...(opts.headers || {}) } });
+  const t = await r.text();
+  if (!r.ok) { let m = t; try { m = JSON.parse(t).message || t; } catch (e) {} throw new Error(m.slice(0, 200)); }
+  return t ? JSON.parse(t) : null;
+}
+async function loadTeamsRemote() {
+  if (!REMOTE) return;
+  try {
+    const rows = await sb('equipos?select=*&limit=2000');
+    if (rows && rows.length) {
+      Object.keys(TEAMS).forEach(k => delete TEAMS[k]);
+      rows.forEach(r => { TEAMS[String(r.id).toUpperCase()] = { n: r.nombre, c: r.categoria, e: r.etapa, m: r.materia || '' }; });
+    }
+  } catch (e) { /* sin conexión: se usa la lista incluida en la página */ }
+}
+const getPending = () => { try { return JSON.parse(localStorage.getItem(PENDING_KEY)) || []; } catch (e) { return []; } };
+const setPending = a => { try { localStorage.setItem(PENDING_KEY, JSON.stringify(a)); } catch (e) {} };
+async function flushPending() {
+  if (!REMOTE || flushPending.busy) return getPending().length;
+  flushPending.busy = true;
+  try {
+    const left = [];
+    for (const row of getPending()) {
+      try { await sb('evaluaciones?on_conflict=client_id', { method: 'POST', headers: { Prefer: 'resolution=ignore-duplicates,return=minimal' }, body: JSON.stringify(row) }); }
+      catch (e) { left.push(row); flushPending.lastError = e.message; }
+    }
+    setPending(left);
+    return left.length;
+  } finally { flushPending.busy = false; }
+}
+let adminData = [];
+const mapRow = r => { const t = TEAMS[String(r.equipo_id).toUpperCase()] || {};
+  return { team: r.equipo_id, evaluator: r.evaluador, presentation: r.presento_con, scores: r.puntajes, total: Number(r.total), comments: r.comentarios, timestamp: Date.parse(r.created_at), category: t.c, stage: t.e }; };
+const getAdminData = () => REMOTE ? adminData : loadData();
 
 let currentEval = { team: null, category: null, stage: null, presentation: null, evaluator: null, scores: {} };
 
@@ -911,7 +926,14 @@ function submitEvaluation() {
     scores: { ...currentEval.scores }, breakdown, total,
     comments: document.getElementById('eval-comments')?.value || '', timestamp: Date.now()
   };
-  const data = loadData(); data.push(record); saveData(data);
+  const data = loadData(); data.push(record); saveData(data);   // copia local de respaldo
+  if (REMOTE) {
+    setPending([...getPending(), { client_id: record.id, equipo_id: record.team, evaluador: record.evaluator, presento_con: record.presentation,
+      puntajes: record.scores, total: record.total, comentarios: record.comments || null }]);
+    flushPending().then(left => left
+      ? showToast('Guardada en este celular. Se enviará al recuperar conexión.', '#d97706')
+      : showToast('¡Evaluación enviada exitosamente!'));
+  }
 
   const cat = CATS[currentEval.category];
   document.getElementById('final-score-display').textContent = total;
@@ -931,19 +953,35 @@ function submitEvaluation() {
     ring.style.strokeDashoffset = 377 * (1 - total / 100);
     document.querySelectorAll('.br-bar i').forEach(i => i.style.width = i.dataset.w + '%');
   }));
-  showToast('¡Evaluación enviada exitosamente!');
+  if (!REMOTE) showToast('¡Evaluación enviada exitosamente!');
 }
 
 // ============================================================
 // ADMIN
 // ============================================================
-function adminLogin() {
-  if (document.getElementById('admin-password').value === ADMIN_PASS) {
-    document.getElementById('login-error').style.display = 'none';
-    renderAdmin(); goTo('screen-admin');
-  } else {
-    document.getElementById('login-error').style.display = 'block';
+async function adminLogin() {
+  const pw = document.getElementById('admin-password').value;
+  const err = document.getElementById('login-error');
+  if (!REMOTE) {
+    if (pw === ADMIN_PASS) { err.style.display = 'none'; renderAdmin(); goTo('screen-admin'); }
+    else { err.textContent = 'Contraseña incorrecta. Intenta de nuevo.'; err.style.display = 'block'; }
+    return;
   }
+  try {
+    adminLogin.pw = pw;
+    adminData = (await sb('rpc/admin_evaluaciones', { method: 'POST', body: JSON.stringify({ pw }) })).map(mapRow);
+    err.style.display = 'none'; renderAdmin(); goTo('screen-admin');
+  } catch (e) {
+    err.textContent = /no autorizado/.test(e.message) ? 'Contraseña incorrecta. Intenta de nuevo.' : 'No se pudo conectar. Revisa tu internet.';
+    err.style.display = 'block';
+  }
+}
+async function refreshAdmin() {
+  if (!REMOTE) { renderAdmin(); return; }
+  try {
+    adminData = (await sb('rpc/admin_evaluaciones', { method: 'POST', body: JSON.stringify({ pw: adminLogin.pw }) })).map(mapRow);
+    renderAdmin(); showToast('Datos actualizados.');
+  } catch (e) { showToast('No se pudo actualizar.', '#dc2626'); }
 }
 function adminLogout() { document.getElementById('admin-password').value = ''; goTo('screen-home'); }
 function switchTab(tab, btn) {
@@ -953,25 +991,36 @@ function switchTab(tab, btn) {
   btn.classList.add('active');
 }
 
+function aggregate(data) {
+  const m = {};
+  data.forEach(r => { (m[r.team] = m[r.team] || { team: r.team, evals: [] }).evals.push(r); });
+  return Object.values(m).map(g => {
+    const p = TEAMS[String(g.team).toUpperCase()] || {}, last = g.evals[g.evals.length - 1];
+    const avg = Math.round(g.evals.reduce((a, e) => a + e.total, 0) / g.evals.length * 10) / 10;
+    return { team: g.team, name: p.n || '', cat: p.c || last.category, stage: p.e || last.stage, avg, n: g.evals.length };
+  });
+}
+
 function renderAdmin() {
-  const data = loadData();
+  const data = getAdminData(), teams = aggregate(data);
   const catKeys = Object.keys(CATS), stageKeys = Object.keys(STAGES);
-  const total = data.length;
-  const avg = total ? Math.round(data.reduce((a, r) => a + r.total, 0) / total) : 0;
-  const activeCats = catKeys.filter(c => data.some(r => r.category === c)).length;
+  const totalTeams = Object.keys(TEAMS).length;
+  const avg = data.length ? Math.round(data.reduce((a, r) => a + r.total, 0) / data.length) : 0;
   document.getElementById('admin-stats').innerHTML = `
-    <div class="stat-card c-software"><div class="stat-ico">${icon('users')}</div><div><div class="stat-val">${total}</div><div class="stat-lbl">Evaluaciones</div></div></div>
-    <div class="stat-card c-fisico"><div class="stat-ico">${icon('chart')}</div><div><div class="stat-val">${avg}</div><div class="stat-lbl">Promedio</div></div></div>
-    <div class="stat-card c-invest"><div class="stat-ico">${icon('layers')}</div><div><div class="stat-val">${activeCats}</div><div class="stat-lbl">Categorías activas</div></div></div>`;
+    <div class="stat-card c-software"><div class="stat-ico">${icon('users')}</div><div><div class="stat-val">${data.length}</div><div class="stat-lbl">Evaluaciones</div></div></div>
+    <div class="stat-card c-invest"><div class="stat-ico">${icon('layers')}</div><div><div class="stat-val">${teams.length}<span style="font-size:15px;color:var(--muted);font-weight:600"> / ${totalTeams}</span></div><div class="stat-lbl">Equipos evaluados</div></div></div>
+    <div class="stat-card c-fisico"><div class="stat-ico">${icon('chart')}</div><div><div class="stat-val">${avg}</div><div class="stat-lbl">Promedio general</div></div></div>`;
 
   const medal = i => `<div class="medal ${i < 3 ? 'm' + (i + 1) : ''}">${i + 1}</div>`;
-  const scoreBar = r => `<div class="team-score-bar"><div class="mini-bar"><div class="mini-fill" style="width:${r.total}%"></div></div><div class="team-score-val">${r.total}</div></div>`;
+  const scoreBar = t => `<div class="team-score-bar"><div class="mini-bar"><div class="mini-fill" style="width:${t.avg}%"></div></div><div class="team-score-val">${t.avg % 1 ? t.avg.toFixed(1) : t.avg}</div></div>`;
+  const sTag = k => k === 'exploracion' ? 's-amber' : k === 'enfoque' ? 's-purple' : 's-blue';
+  const nm = t => `<span style="font-family:'DM Sans',sans-serif;font-weight:500;color:var(--muted)">${esc(t.name)}</span>`;
 
-  const sorted = [...data].sort((a, b) => b.total - a.total);
-  document.getElementById('all-teams-list').innerHTML = sorted.map((r, i) => {
-    const c = CATS[r.category] || { cls: '', short: r.category }, s = STAGES[r.stage] || { label: r.stage };
-    return `<div class="team-row ${c.cls}">${medal(i)}<div class="team-info"><div class="team-name">${esc(r.team)} <span style="font-family:'DM Sans',sans-serif;font-weight:500;color:var(--muted)">${esc((TEAMS[r.team]||{}).n || r.name || '')}</span></div>
-      <div class="team-evaluator"><span class="tag">${c.short}</span><span class="tag ${s.cls || ''}">${s.label}</span>${esc(r.evaluator)}</div></div>${scoreBar(r)}</div>`;
+  const sorted = [...teams].sort((a, b) => b.avg - a.avg);
+  document.getElementById('all-teams-list').innerHTML = sorted.map((t, i) => {
+    const c = CATS[t.cat] || { cls: '', short: t.cat }, s = STAGES[t.stage] || { label: t.stage };
+    return `<div class="team-row ${c.cls}">${medal(i)}<div class="team-info"><div class="team-name">${esc(t.team)} ${nm(t)}</div>
+      <div class="team-evaluator"><span class="tag">${c.short}</span><span class="tag ${sTag(t.stage)}">${s.label}</span>${t.n} ${t.n > 1 ? 'evaluaciones' : 'evaluación'}</div></div>${scoreBar(t)}</div>`;
   }).join('') || '<div class="empty" style="text-align:center">Sin evaluaciones aún.</div>';
 
   let html = '';
@@ -979,13 +1028,15 @@ function renderAdmin() {
     const c = CATS[cat];
     html += `<div class="category-card ${c.cls}"><div class="category-header"><div class="cat-icon">${icon(c.icon)}</div>
       <div><div style="font-family:'Syne',sans-serif;font-size:17px;font-weight:800;">${c.label}</div>
-      <div style="font-size:12px;color:var(--muted);">Mejores equipos por etapa</div></div></div>`;
+      <div style="font-size:12px;color:var(--muted);">Mejores equipos por etapa (promedio de evaluadores)</div></div></div>`;
     stageKeys.forEach(stage => {
       const st = STAGES[stage];
-      const list = data.filter(r => r.category === cat && r.stage === stage).sort((a, b) => b.total - a.total).slice(0, 3);
-      html += `<div class="stage-section"><div class="stage-label">${st.label}<span class="stage-badge">${st.sem}</span></div>`;
+      const inStage = teams.filter(t => t.cat === cat && t.stage === stage);
+      const list = [...inStage].sort((a, b) => b.avg - a.avg).slice(0, 3);
+      const registered = Object.values(TEAMS).filter(p => p.c === cat && p.e === stage).length;
+      html += `<div class="stage-section"><div class="stage-label">${st.label}<span class="stage-badge">${st.sem}</span><span style="margin-left:auto;text-transform:none;letter-spacing:0">${inStage.length}/${registered} evaluados</span></div>`;
       html += list.length
-        ? list.map((r, i) => `<div class="team-row">${medal(i)}<div class="team-info"><div class="team-name">${esc(r.team)} <span style="font-family:'DM Sans',sans-serif;font-weight:500;color:var(--muted)">${esc((TEAMS[r.team]||{}).n || r.name || '')}</span></div><div class="team-evaluator">${esc(r.evaluator)}</div></div>${scoreBar(r)}</div>`).join('')
+        ? list.map((t, i) => `<div class="team-row">${medal(i)}<div class="team-info"><div class="team-name">${esc(t.team)} ${nm(t)}</div><div class="team-evaluator">${t.n} ${t.n > 1 ? 'evaluaciones' : 'evaluación'}</div></div>${scoreBar(t)}</div>`).join('')
         : `<div class="empty">Sin evaluaciones en esta etapa.</div>`;
       html += `</div>`;
     });
@@ -995,9 +1046,9 @@ function renderAdmin() {
 }
 
 function exportCSV() {
-  const data = loadData();
-  const headers = ['Equipo', 'Proyecto', 'Evaluador', 'Categoría', 'Etapa', 'Presentación', 'Puntaje Total', 'Comentarios', 'Fecha'];
-  const rows = data.map(r => [r.team, (TEAMS[r.team] || {}).n || r.name || '', r.evaluator, (CATS[r.category] || {}).label || r.category, (STAGES[r.stage] || {}).label || r.stage, r.presentation, r.total, r.comments || '', new Date(r.timestamp).toLocaleString('es-MX')]);
+  const data = getAdminData();
+  const headers = ['Equipo', 'Proyecto', 'Clave materia', 'Evaluador', 'Categoría', 'Etapa', 'Presentó con', 'Puntaje', 'Comentarios', 'Fecha'];
+  const rows = data.map(r => { const p = TEAMS[String(r.team).toUpperCase()] || {}; return [r.team, p.n || '', p.m || '', r.evaluator, (CATS[r.category] || {}).label || r.category, (STAGES[r.stage] || {}).label || r.stage, r.presentation, r.total, r.comments || '', new Date(r.timestamp).toLocaleString('es-MX')]; });
   const csv = '\ufeff' + [headers, ...rows].map(r => r.map(v => `"${String(v).replace(/"/g, '""')}"`).join(',')).join('\n');
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' }));
@@ -1005,6 +1056,7 @@ function exportCSV() {
 }
 
 function clearData() {
+  if (REMOTE) { showToast('Los datos están en Supabase: bórralos desde Table Editor.', '#d97706'); return; }
   if (confirm('¿Eliminar todos los datos de evaluación? Esta acción no se puede deshacer.')) {
     localStorage.removeItem(STORAGE_KEY);
     renderAdmin();
@@ -1013,6 +1065,8 @@ function clearData() {
 }
 
 buildSteppers();
+loadTeamsRemote().then(flushPending);
+window.addEventListener('online', flushPending);
 </script>
 </body>
 </html>
